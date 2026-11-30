@@ -56,7 +56,8 @@ ACCISA_LUCE_KWH = 0.0227               # €/kWh — residenti fino a 3 kW: vedi
 IVA_LUCE = 0.10
 
 RETE_GAS_FISSA = 6.1325 + 1.15041667   # €/mese — distribuzione + canone comunale
-RETE_GAS_SMC = 0.07668019 + 0.111183 + 0.03846154  # €/Smc — trasporto, distribuzione, altri oneri (scaglione 120-480)
+# Trasporto QT dalla bolletta di ottobre 2026 (0,10978796; a settembre era 0,07668019): aggiornamento ARERA del 4° trimestre.
+RETE_GAS_SMC = 0.10978796 + 0.111183 + 0.03846154  # €/Smc — trasporto, distribuzione, altri oneri (scaglione 120-480)
 ONERI_GAS_FISSA = -1.8025              # €/mese — UG2 (è uno sconto)
 ONERI_GAS_SMC = 0.0496 + 0.02820513 + 0.00769231   # €/Smc — UG2, altri oneri, UG3
 ACCISA_GAS_SMC = 0.175 + 0.005165      # €/Smc — erariale + addizionale regionale (scaglione 120-480 Smc/anno)
